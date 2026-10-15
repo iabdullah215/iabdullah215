@@ -1,5 +1,5 @@
-<h1 align="center">Hi, I'm Abdullah aka hwatSauce</h1>
-<h3 align="center">| Cyber Security Analyst | CTF Player | Red Teamer | Pentester | DevSecOps | Gamer |</h3>
+<h1 align="center">Hi, I'm Abdullah aka hwatsauce</h1>
+<h3 align="center">| System Security | Red Teamer | Pen-tester | AI Security | Security Researcher | Application Security |</h3>
 
 ---
 
@@ -22,7 +22,4 @@
 
 - Reach me at:
 
- **abdullah.MnM@proton.me**
- **muhammadabdullah8040@gmail.com**
-
----
+**muhammadabdullah8040@gmail.com**
